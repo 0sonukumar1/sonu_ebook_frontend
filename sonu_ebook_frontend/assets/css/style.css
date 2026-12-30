@@ -1,6 +1,7 @@
 :root {
     /* background: #0f172a; */
     /* background: #0f172a; */
+    /* --heading: #0f172a; */
     --bg: #f8fafc;
     --card: #ffffff;
     --text: #0f172a;
@@ -27,9 +28,12 @@ body {
 }
 
 header {
-    background: var(--card);
+    background: var(--heading);
     border-bottom: 1px solid var(--border);
     padding: 16px 24px;
+    /* padding-top:0.5rem;
+    padding-bottom: 0.5rem; */
+    border-bottom: 1px solid lightblue;
     display: flex;
     justify-content: space-between;
     align-items: center;
