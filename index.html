@@ -5,6 +5,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>PDF📚..✏️</title>
+    <link rel="icon" href="/sonu_ebook_frontend/comman/slide/img_slide/slide1.jpg" type="image/x-icon">
+    <!-- img-slider down -->
+    <link rel="stylesheet" href="./sonu_ebook_frontend/comman/slide/img_slide.css" />
+    <script src="./sonu_ebook_frontend/comman/slide/img_slide.js"defer></script>
+    <!-- img-slider up-->
     <!-- <link rel="stylesheet" href="./assets/css/style.css" /> -->
      <link rel="stylesheet" href="/sonu_ebook_frontend/assets/css/style.css">
      <script src="/sonu_ebook_frontend/netlifyiconjs/netlifyicon.js" defer></script>
@@ -33,15 +38,34 @@
 
 <body>
     <header>
-        <div class="brand" style="color: rgb(38, 0, 255);rgb(5, 166, 219);"> <span style="Ltext-decoration: underline;text-decoration-style: wavy;color:rpba(255, 255, 0, 0.74)">
-        <!-- 🔢🎨. -->Kidzo📚..✏️
+        <div class="brand" style="color: rgb(1, 0, 7);rgb(5, 166, 219);"> <span style="Ltext-decoration: underline;text-decoration-style: wavy;color:rpba(255, 255, 0, 0.74)">
+        <!-- 🔢🎨. -->
+         <!-- Kidzo📚..✏️ -->
+        📚 Sonu eBook 
       </span>
         
       </div>
       <div style="text-align: right"> 
-         <div style="color: rgb(2, 62, 82);">Sonu pdf Store</div> </div>
+         <div style="color: rgb(0, 0, 0);">pdf Store</div> </div>
     </header>
+<!--class="slider_hole_container" down  -->
+<div class="slider_hole_container ">
+    <div class="slider" id="slider" aria-label="Seamless Automatic Image Slider">
+        <div class="slides" id="slides">
+            <img src="/sonu_ebook_frontend/comman/slide/img_slide/slide1.jpg" alt="Slide 1" loading="eager" decoding="async" />
+            <img src="/sonu_ebook_frontend/comman/slide/img_slide/slide4.jpg" alt="Slide 2" loading="eager" decoding="async" />
+            <img src="/sonu_ebook_frontend/comman/slide/img_slide/slide5.jpg" loading="eager" decoding="async" />
+            <img src="/sonu_ebook_frontend/comman/slide/img_slide/slide1.jpg" alt="Slide 4" loading="eager" decoding="async" />
+            <img src="/sonu_ebook_frontend/comman/slide/img_slide/slide4.jpg" alt="Slide 5" loading="eager" decoding="async" />
+        </div>
 
+        <button class="omr-slider-nav-btn prev" id="prevBtn" aria-label="Previous slide">&#10094;</button>
+        <button class="omr-slider-nav-btn next" id="nextBtn" aria-label="Next slide">&#10095;</button>
+
+        <div class="dots" id="dots" style="margin:-10px"></div>
+    </div>
+</div>
+<!--class="slider_hole_container" up  -->
     <main class="container">
         <section class="grid-2" id="booksGrid">
             <div class="card">

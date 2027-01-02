@@ -30,14 +30,13 @@ document
     e.preventDefault();
     const statusEl = document.getElementById("checkoutStatus");
     const bookKey = document.getElementById("bookSelect").value;
-    console.log(bookKey);
     const customerName = document.getElementById("customerName").value.trim();
     const customerEmail = document.getElementById("customerEmail").value.trim();
 
     setStatus(statusEl, "Order बनाया जा रहा है...", "ok");
 
     try {
-      const res = await fetch(`${API_BASE}/api/lookup-order`, {
+      const res = await fetch(`${API_BASE}/api/create-order`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ bookKey, customerName, customerEmail }),
